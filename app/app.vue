@@ -1,3 +1,5 @@
+<!--Initial commit-->
+
 <script setup>
 // 1. Define your strings first
 const title = 'Temporal Blueprint'
